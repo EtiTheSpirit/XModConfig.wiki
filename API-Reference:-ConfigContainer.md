@@ -9,6 +9,14 @@ A reference to the current player. This will only be set if `player` exists in t
 ### int **EntityId** [readonly]
 A reference to the ID of the current player's entity. This will be only set if both `entity` and `world` exist in the current script context, and if `entity` points to the player (and not something else, like the player's mech). This will be nil otherwise.
 
+### int **ReferenceType* [readonly]
+Represents the current manner in which the ConfigContainer is able to store data.
+* This will be -1 if XModConfig is not installed properly.
+* This will be 0 if XModConfig is using a player reference.
+* This will be 1 if XModConfig is using an entity ID (via world + entity)
+* This will be 2 if XModConfig was not able to create a configuration representation in the current context due to player, world, and entity all being nil (or entity not being the player)
+* This will be 3 if unsafe Lua is enabled and no references are required to make a configuration work.
+
 ### bool **IsUnsafeLuaEnabled** [readonly]
 A direct reference to XModConfig.IsUnsafeLuaEnabled. True if Starbound is allowing full Lua access because the user set unsafe Lua to `true` in their game data file.
 

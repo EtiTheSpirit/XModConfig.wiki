@@ -6,14 +6,15 @@ Implementing XModConfig when it may or may not even exist sounds difficult, but 
 **Let's look at a real world example from my Spirit Guardian race mod:** In my mod, I have radio messages that appear on March 11 to recognize the anniversary of *Ori and the Blind Forest*. Whether or not these messages show is something the user can configure via XModConfig, and my mod doesn't require that users have it.
 
 ```lua
--- PassiveEvents.lua
-
 -- require(lua radio message library)
 -- require(initialization utility)
 require("/scripts/xmodcfg_util/XModConfigProxy.lua")
 
 -- POINT OF INTEREST #1: SPECIFY A LOCAL FOR THIS, AND GIVE IT NO VALUE (identical to "= nil")
 local XModConfig
+
+-- This represent my mod's actual config object, and is up here so we can use it anywhere in this script after it's defined.
+local MyModConfig
 
 function init()
 	-- LuaRadioMessages is one of my classes that allows radioMessages to be constructed and sent purely in Lua.
@@ -36,6 +37,7 @@ function postinit()
 	local cfg -- This is my custom configuration object.
 	if XModConfig ~= nil then
 		cfg = XModConfig:Instantiate("OriModRedux")
+		MyModConfig = cfg
 	else
 		sb.logInfo("XModConfig is not installed.")
 	end

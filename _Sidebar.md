@@ -5,4 +5,5 @@
 * [Step 3b: Implementation (Optional Mode)](https://github.com/XanTheDragon/XModConfig/wiki/3-%5BOptional-Mode%5D-Usage-Example)
 
 # API Reference
-(WIP literally right now)
+[XModConfig][https://github.com/XanTheDragon/XModConfig/wiki/API-Reference:-XModConfig]
+[ConfigContainer][https://github.com/XanTheDragon/XModConfig/wiki/API-Reference:-ConfigContainer]

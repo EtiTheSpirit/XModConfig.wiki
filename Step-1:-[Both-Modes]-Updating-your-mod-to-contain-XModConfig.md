@@ -111,4 +111,4 @@ When you add configs to your mod, you will do what you see above. Here's a real 
 ```
 
 And here's what that patch creates:
-![](https://i.gyazo.comFe2ff903e9d460df1878bc9962263e414.gif)
+![](https://i.gyazo.com/fe2ff903e9d460df1878bc9962263e414.gif)

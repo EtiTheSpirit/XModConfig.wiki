@@ -1,0 +1,109 @@
+To implement XModConfig into your mod, you must complete at least one basic step, which is to patch in your mod's presence. **This is required even if your user doesn't have to install XModConfig.**
+
+# Step 1: Config patch
+Create a file called `XMODCONFIG.config.patch` in the root of your mod directory.
+
+Now, you will need to determine a **simple, unique name** that **must be filesystem safe**. XModConfig enforces that your names use `a-z A-Z 0-9 +-_`, space included. Any characters that don't fall into this list will throw an error on instantiation. In most cases, your mod's internal ID will work just fine.
+
+Patches follow a simple format. Here is the example from the RootSys repository.
+```json
+[
+	{ 
+		"op": "add", 
+		
+		// This is VERY important! When you call XModConfig:Instantiate(), the specified name must be IDENTICAL to the mod name specified here, or else it will error!
+		
+		"path": "/ModsWithConfig/YOUR-MOD-NAME-HERE", 
+		
+		"value": {
+			"FriendlyName" : "My mod's friendly name here",
+			"ConfigInfo" : [ // Yes, capital C.
+				{
+					// [Required] The key is the config key saved to file. Cannot be null.
+					"key" : "myConfigKey1",
+					
+					// [Required] default is the default value. Cannot be null, and cannot be a json array (no [] or {})
+					// Arrays should be stored as strings with a known separator, and you should handle this separator yourself.
+					"default" : 50,
+					
+					// [Optional] If true, the value type of `myConfigKey` is going to be enforced to be identical to the type of `default`.
+					// If this is true, the config menu may also use a more appropriate GUI element, for instance boolean types will see a checkbox instead of a textbox to enter a custom value.
+					"enforceType" : true,
+					
+					// [Optional] If the value of "default" is a number, and the value input to the config key is a number, this is the limit of said numeric value.
+					// If enforceType is false and the value input is not a number, this will do nothing.
+					// Index #1 is the minimum, and index #2 is the maximum. This means number can be anywhere from 0 to 100, 0 and 100 included.
+					// An optional third index can be specified as true. If a third index is added and its value is equal to true, the value will be forced to be a whole number.
+					// put "inf" to represent infinity (and "-inf" to represent -infinity)
+					"limits": [0, 100, true]
+					
+					// [Required] Display data for this config key in the config menu.
+					"display" : {
+						// [Required] The name of the setting to display. This should be a human-friendly name that briefly describes what the setting does in a few words.
+						"name" : "My Configuration Key #1",
+						
+						// [Optional] A more detailed explanation 
+						"description" : "This is the first configuration value that will show up in the config list! It needs to be a number between or including 0 and 100, and must be a whole number."
+					}
+				},
+				
+				{
+					"key" : "asdf",
+					"default" : true,
+					"enforceType" : true,
+					"display" : {
+						"name" : "ass-duff-moo-vee",
+						"description" : "stop ffs"
+					}
+				}
+			]
+		}
+	}
+]
+```
+
+When you add configs to your mod, you will do what you see above. Here's a real world example from my Spirit Guardian mod:
+```json
+[
+	{
+		"op" : "test",
+		"path" : "/ModsWithConfig"
+	},
+	{ 
+		"op": "add", 
+		"path": "/ModsWithConfig/OriModRedux", 
+		"value": {
+			"FriendlyName" : "Spirit Guardian Mod",
+			"ConfigInfo" : [
+				{
+					"key" : "eventMessagesEnabled",
+					"default" : true,
+					"enforceType" : true,
+					"display" : {
+						"name" : "Enable event messages",
+						"description" : "If enabled, your SAIL will display a message and give you a quest (with no requirements, so it's just a free reward) every March 11 to recognize the anniversary of Ori the Game."
+					}
+				},
+				{
+					"key" : "useSeinVoiceSounds",
+					"default" : false,
+					"enforceType" : true,
+					"display" : {
+						"name" : "Use Sein sounds",
+						"description" : "If enabled, event messages will also play one of Sein's voice sound effects. This is disabled by default since they are quite unexpected and more of a surprise than a cohesion feature."
+					}
+				},
+				{
+					"key" : "debugAlwaysRunMessage",
+					"default" : false,
+					"enforceType" : true,
+					"display" : {
+						"name" : "^#FF1111;[Debug] ^reset;Always run events",
+						"description" : "If enabled, the mod will behave as if the date is March 11 no matter what, causing the birthday message to display every time the player spawns."
+					}
+				}
+			]
+		}
+	}
+]
+```

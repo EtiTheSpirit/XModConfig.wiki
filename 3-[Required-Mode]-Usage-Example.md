@@ -1,4 +1,4 @@
-## STOP! If your mod doesn't require users to have XModConfig (you picked Route #1 in Getting Started), these are the wrong instructions!
+# STOP! If your mod doesn't require users to have XModConfig (you picked *Route #1* in Getting Started), these are the wrong instructions!
 
 Implementation of XModConfig is incredibly straightforward. Let's look at an example:
 

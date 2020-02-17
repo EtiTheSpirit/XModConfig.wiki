@@ -13,5 +13,6 @@ You will need to install the XModConfig Root Systems and API, as well as the GUI
 
 You will need to install the XModConfig Root Systems and API, as well as the GUI.
 
-## Move On!
-From here, you should go to Part 2.
+***
+
+Done? Great! Move onward to the next phase of setup: [2 [Both Modes] Updating your mod to contain XModConfig](https://github.com/XanTheDragon/XModConfig/wiki/2---%5BBoth-Modes%5D-Updating-your-mod-to-contain-XModConfig)

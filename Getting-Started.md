@@ -1,6 +1,3 @@
-# Getting Started
-There's two possible routes you can take to install this system into your mod.
-
 ## Route #1: Your mod *optionally* uses XModConfig, and *will* work without it installed.
 **Only follow this step if you are taking Route #1.**
 

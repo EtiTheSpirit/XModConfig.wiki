@@ -12,3 +12,6 @@ You will need to install the XModConfig Root Systems and API, as well as the GUI
 **Only follow this step if you are taking Route #2.**
 
 You will need to install the XModConfig Root Systems and API, as well as the GUI.
+
+## Move On!
+From here, you should go to Part 2.

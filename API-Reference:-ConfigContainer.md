@@ -23,8 +23,8 @@ A direct reference to XModConfig.IsUnsafeLuaEnabled. True if Starbound is allowi
 ### string **ModName** [readonly]
 A reference to this mod's ID. This is identical to the string parameter that **XModConfig::Instantiate** was called with.
 
-### table **RawJSON**
-A reference to the raw JSON data stored if unsafe Lua is enabled. While this is not readonly, manipulation of the data will cause errors. Use the Get/Set API to edit this data instead.
+### table **RawJSON** [readonly]
+A reference to the raw JSON data stored if unsafe Lua is enabled.
 
 
 # Methods

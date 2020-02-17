@@ -1,0 +1,2 @@
+# API
+Variant is a simple representation of "any type of value". It is strictly terminology. It is identical to a `Tuple`, for all intents and purposes, which represents a list of one or more of any type of value.

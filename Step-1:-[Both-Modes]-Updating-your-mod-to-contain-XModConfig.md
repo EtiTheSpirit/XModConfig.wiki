@@ -63,6 +63,8 @@ Patches follow a simple format. Here is the example from the RootSys repository.
 ```
 
 When you add configs to your mod, you will do what you see above. Here's a real world example from my Spirit Guardian mod:
+
+###### n.b. the test line isn't required but it's handy if you don't want a giant json patch exception should your user not have the mod.
 ```json
 [
 	{
@@ -107,3 +109,6 @@ When you add configs to your mod, you will do what you see above. Here's a real 
 	}
 ]
 ```
+
+And here's what that patch creates:
+![](https://i.gyazo.comFe2ff903e9d460df1878bc9962263e414.gif)

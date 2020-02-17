@@ -1,4 +1,4 @@
-# STOP! If your mod requires users to have XModConfig no matter what (you picked Route #2 in [Getting Started](https://github.com/XanTheDragon/XModConfig/wiki/Getting-Started)), these are the wrong instructions!
+# STOP! If your mod requires users to have XModConfig no matter what (you picked *Route #2* in [Getting Started](https://github.com/XanTheDragon/XModConfig/wiki/Getting-Started)), these are the wrong instructions!
 ***
 
 Implementing XModConfig when it may or may not even exist sounds difficult, but thankfully, it's not *too bad*. The setup process is relatively easy. It's virtually identical, except we go to the proxy, and use an if statement to check if the mod actually exists.

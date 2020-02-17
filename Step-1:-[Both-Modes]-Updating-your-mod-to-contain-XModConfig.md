@@ -6,7 +6,7 @@ Create a file called `XMODCONFIG.config.patch` in the root of your mod directory
 Now, you will need to determine a **simple, unique name** that **must be filesystem safe**. XModConfig enforces that your names use `a-z A-Z 0-9 +-_`, space included. Any characters that don't fall into this list will throw an error on instantiation. In most cases, your mod's internal ID will work just fine.
 
 Patches follow a simple format. Here is the example from the RootSys repository.
-```json
+```
 [
 	{ 
 		"op": "add", 

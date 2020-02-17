@@ -29,7 +29,7 @@ A reference to the raw JSON data stored if unsafe Lua is enabled. While this is 
 
 # Methods
 
-### void **Set**(string *key*, Variant *value*)
+### void **Set**(string *key*, [Variant][2] *value*)
 Sets the specified config key to the given value. This will error if `key` is not a `string`, or if `value` is `userdata` (or otherwise can't be serialized into JSON)
 
 ### [Variant][2] **Get**(string *key*, [[Variant][2] *defaultValue* = nil], [bool *setIfDoesntExist* = false])

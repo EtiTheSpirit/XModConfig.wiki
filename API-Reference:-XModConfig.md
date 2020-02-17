@@ -3,7 +3,7 @@ XModConfig is the core type representing all of the systems needed to access con
 
 # Constructors
 
-### [ConfigContainer][1] Instantiate(*string* modName)
+### [ConfigContainer][1] XModConfig:Instantiate(*string* modName)
 Attempts to instantiate a new [ConfigContainer][1] from the given mod name. This has several cases in which it will error, including:
 * If the `modName` parameter isn't a string
 * If the `modName` parameter is empty or is only whitespace

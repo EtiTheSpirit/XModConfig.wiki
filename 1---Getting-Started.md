@@ -4,8 +4,10 @@
 
 Create a new file `/scripts/xmodcfg_util/XModConfigProxy.lua` and give it the contents of this file: https://github.com/XanTheDragon/XModConfig/blob/DEVELOPER_RESOURCES/scripts/xmodcfg_util/XModConfigProxy.lua
 
+You will need to install the XModConfig Root Systems and API, as well as the GUI, **but be ready to uninstall them to test compatibility.**
+
 ***
-## Route #2: Required MOde
+## Route #2: Required Mode
 ### Your mod *requires* users to have XModConfig - No exceptions.
 **Only follow this step if you are taking Route #2.**
 

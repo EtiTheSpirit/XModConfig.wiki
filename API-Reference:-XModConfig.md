@@ -9,6 +9,7 @@ Attempts to instantiate a new [ConfigContainer][1] from the given mod name. This
 * If the `modName` parameter violates naming standards (must strictly use `a-z A-Z 0-9 +-_`, space included)
 * If it is called before `init` completes (specifically tests if `sb` exists in the current context. If it doesn't an error is thrown.)
 * XModConfig is not installed properly due to the `RootSys` component being missing.
+* The given `modName` is not registered in `XMODCONFIG.config`
 
 # Properties
 

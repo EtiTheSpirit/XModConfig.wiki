@@ -1,4 +1,3 @@
-# API
 ConfigContainer is the object created by XModConfig's constructor. This object allows editing of configuration data for a specific mod.
 
 # Properties

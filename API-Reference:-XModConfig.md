@@ -14,7 +14,7 @@ Attempts to instantiate a new [ConfigContainer][1] from the given mod name. This
 # Properties
 
 ### bool IsUnsafeLuaEnabled [readonly]
-True if Starbound is allowing full Lua access because the user set unsafe Lua to true in their game data file. If this is true, the config will save to a local file present in...
+True if Starbound is allowing full Lua access because the user set safeScripts=false to true in their game data file. If this is true, the config will save to a local file present in...
 * `%appdata%\.StarboundModConfigs\modName\config.cfg` on Windows
 * `~/.StarboundModConfigs/modName/config.cfg` on OS-X and Linux.
 

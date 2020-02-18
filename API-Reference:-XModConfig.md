@@ -1,3 +1,5 @@
+XModConfig is the core static class that marshals access to mod configuration entities. Through it's constructor method, `Instantiate`, mods' configurations can be accessed.
+
 # Constructors
 
 ### [ConfigContainer][1] XModConfig:Instantiate(*string* modName)

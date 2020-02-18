@@ -1,7 +1,6 @@
-# API
-ModListTable is a stock Lua `table`, but its structure is unique.
+ModListTable is a stock Lua `table` and is not a unique class representation, but it is receiving its page to better detail its structure without trying to cram it into the small space available on the other page.
 
-# This table will contain two indices
+# Indices
 
 ### array ModsWithConfig
 This array is a list of strings storing every registered mod name (registered via `XMODCONFIG.config.patch`)

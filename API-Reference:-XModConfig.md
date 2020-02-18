@@ -1,6 +1,3 @@
-# API
-XModConfig is the core type representing all of the systems needed to access config data for mods, as well as marshal said data.
-
 # Constructors
 
 ### [ConfigContainer][1] XModConfig:Instantiate(*string* modName)

@@ -2,19 +2,19 @@ ModListTable is a stock Lua `table` and is not a unique class representation, bu
 
 # Indices
 
-### array ModsWithConfig
+### string[] ModsWithConfig
 This array is a list of strings storing every registered mod name (registered via `XMODCONFIG.config.patch`)
 
-### table ModList
-ModList is a table where the keys are registered mod names, and the values are the root table patched in via `XMODCONFIG.config.patch`.
+### Dictionary<string, [ConfigInfoContainer][1]> ModList
+ModList is a table where the keys are registered mod names, and the values are ConfigInfoContainers, which are identical to the contents of the applicable XMODCONFIG.config.patch.
 
 For instance:
 ```lua
 ModList = {
-    ["myModName"] = {
-        FriendlyName = "My Friendly Mod Name",
-        ConfigInfo = { ... }
-    },
+    ["myModName"] = (CONFIG INFO FOR myModName),
+    ["otherModName"] = (CONFIG INFO FOR otherModName),
     ...
 }
 ```
+
+[1]: https://github.com/XanTheDragon/XModConfig/wiki/API-Reference:-ConfigInfoContainer

@@ -18,9 +18,9 @@ If specified, this table must have two values at a minimum. Its structure is `[m
 ### table display
 Contains....
 
-### string name
+#### string name
 The user-friendly name of this config key.
 
-### string? description
+#### string? description
 ###### n.b. ? means "nullable", or optional. THIS VALUE MAY BE NIL!
 A more detailed description of what this config key does.

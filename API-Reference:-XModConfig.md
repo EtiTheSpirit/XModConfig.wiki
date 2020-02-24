@@ -23,7 +23,9 @@ True if Starbound is allowing full Lua access because the user set safeScripts=f
 ### [ModListTable][3] GetConfigurableMods()
 Returns the list of registered mods. See [ModListTable][3] for more information. **Notice:** If XModConfig is not installed properly, this will return nil.
 
-
+### boolean? IsWindows()
+###### n.b. ? means "nullable", or optional. THIS VALUE MAY BE NIL!
+Returns `nil` if `IsUnsafeLuaEnabled` is false. Returns `true` if the current OS is Windows (tested by looking for `windir` in the system environment variables) and `false` if it is not. This is mainly used by the GUI to display the config file path, but is exposed since it could be handy.
 
 [1]: https://github.com/XanTheDragon/XModConfig/wiki/API-Reference:-ConfigContainer
 [2]: https://github.com/XanTheDragon/XModConfig/wiki/API-Reference:-Variant

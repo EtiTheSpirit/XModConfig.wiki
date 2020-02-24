@@ -9,5 +9,15 @@ Here, you will see various tutorials on how to implement XModConfig, as well as 
 * [Step 3b: Implementation (Optional Mode)](https://github.com/XanTheDragon/XModConfig/wiki/3-%5BOptional-Mode%5D-Usage-Example)
 
 # API Reference
+### Main Classes
 * [XModConfig](https://github.com/XanTheDragon/XModConfig/wiki/API-Reference:-XModConfig)
 * [ConfigContainer](https://github.com/XanTheDragon/XModConfig/wiki/API-Reference:-ConfigContainer)
+
+### Sub-Classes
+* [ModListTable](https://github.com/XanTheDragon/XModConfig/wiki/API-Reference:-ModListTable)
+* [ConfigInfoContainer](https://github.com/XanTheDragon/XModConfig/wiki/API-Reference:-ConfigInfoContainer)
+* [ConfigInfoObject](https://github.com/XanTheDragon/XModConfig/wiki/API-Reference:-ConfigInfoObject)
+
+### Other
+* [`readonly` Attribute](https://github.com/XanTheDragon/XModConfig/wiki/API-Reference:-readonly-Attribute)
+* [Variant](https://github.com/XanTheDragon/XModConfig/wiki/API-Reference:-Variant)

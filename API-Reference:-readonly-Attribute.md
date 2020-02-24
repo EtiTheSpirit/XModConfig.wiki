@@ -1,4 +1,4 @@
-If a property has the `[readonly]` attribute applied to it, then the applicable value can only be read from. Attempting to set the value will throw an error.
+If a property has the `[readonly]` attribute applied to it, then the applicable value can only be read from. Attempting to write to the value will throw an error.
 
 ## Examples
 

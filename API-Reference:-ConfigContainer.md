@@ -2,13 +2,13 @@ ConfigContainer is the object created by XModConfig's constructor. This object a
 
 # Properties
 
-### [player][1] **Player** [readonly]
+### [player][1] **Player** *[[readonly]][3]*
 A reference to the current player. This will only be set if `player` exists in the current script context, and will be nil otherwise.
 
-### int **EntityId** [readonly]
+### int **EntityId** *[[readonly]][3]*
 A reference to the ID of the current player's entity. This will be only set if both `entity` and `world` exist in the current script context, and if `entity` points to the player (and not something else, like the player's mech). This will be nil otherwise.
 
-### int **ReferenceType** [readonly]
+### int **ReferenceType** *[[readonly]][3]*
 Represents the current manner in which the ConfigContainer is able to store data.
 * This will be -1 if XModConfig is not installed properly.
 * This will be 0 if XModConfig is using a player reference.
@@ -16,13 +16,13 @@ Represents the current manner in which the ConfigContainer is able to store data
 * This will be 2 if XModConfig was not able to create a configuration representation in the current context due to player, world, and entity all being nil (or entity not being the player)
 * This will be 3 if unsafe Lua is enabled and no references are required to make a configuration work.
 
-### boolean **IsUnsafeLuaEnabled** [readonly]
+### boolean **IsUnsafeLuaEnabled** *[[readonly]][3]*
 A direct reference to XModConfig.IsUnsafeLuaEnabled. True if Starbound is allowing full Lua access because the user set unsafe Lua to `true` in their game data file.
 
-### string **ModName** [readonly]
+### string **ModName** *[[readonly]][3]*
 A reference to this mod's ID. This is identical to the string parameter that **XModConfig::Instantiate** was called with.
 
-### table **RawJSON** [readonly]
+### table **RawJSON** *[[readonly]][3]*
 A reference to the raw JSON data stored if unsafe Lua is enabled.
 
 
@@ -40,3 +40,4 @@ Identical to calling Set(*key*, nil). Serves as a mnemonic reference. This will 
 
 [1]: https://starbounder.org/Modding:Lua/Tables/Player
 [2]: https://github.com/XanTheDragon/XModConfig/wiki/API-Reference:-Variant
+[3]: https://github.com/XanTheDragon/XModConfig/wiki/API-Reference:-readonly-Attribute

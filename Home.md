@@ -16,6 +16,7 @@ If you cannot install Quickbar Mini for any reason, follow these steps:
 1) Enable administrator mode by entering `/admin` into the chat.
 2) Move your mouse cursor so that it is on top of your player.
 3) Enter `/spawnitem xmodconfigurator` into the chat and press enter. It will spawn the item at your cursor. Use this item to open the config GUI.
+4) Turn administrator mode off by entering `/admin` into the chat again.
 
 # Tutorial: Setting Up The API (For Developers)
 * [Step 1: Getting Started](https://github.com/XanTheDragon/XModConfig/wiki/1---Getting-Started)

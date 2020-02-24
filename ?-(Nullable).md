@@ -1,4 +1,4 @@
-The nullable attribute (Shown via appending a `?` after a type) means that a given value may deviate from the given type and be `nil` instead. Values not labeled as nullable will never be nil.
+The nullable attribute (Shown via appending a `?` after a type) means that a given value may deviate from the given type and be `nil` instead. Values not labeled as nullable will **never** be `nil`.
 
 ## Example
 

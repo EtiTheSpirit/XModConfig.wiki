@@ -7,12 +7,10 @@ The key this configuration value has associated with it.
 ### Tuple<string, boolean, number> default
 The default value that this config key will be given if it does not already have a value. This can be any Lua primitive type except for tables.
 
-### boolean? enforceType
-###### n.b. ? means "nullable", or optional. THIS VALUE MAY BE NIL!
+### [boolean?][1] enforceType
 If true, the value of this config key will be enforced so that it is equal to the value of `default`. This is mainly enforced in the GUI. The GUI will prevent users from entering text if `default` is a number and `enforceType` is true, for instance. If this is false, the config value will show up as a text box no matter what type the default value is. This must be true to leverage the unique UI elements for specific types.
 
-### table? limits
-###### n.b. ? means "nullable", or optional. THIS VALUE MAY BE NIL!
+### [table?][1] limits
 If specified, this table must have two values at a minimum. Its structure is `[min, max, isWholeOnly]`. `isWholeOnly` should be tested to be `== true` as it is not guaranteed to be a boolean value (it may be nil).
 
 ### table display
@@ -21,6 +19,7 @@ Contains....
 #### string name
 The user-friendly name of this config key.
 
-#### string? description
-###### n.b. ? means "nullable", or optional. THIS VALUE MAY BE NIL!
+#### [string?][1] description
 A more detailed description of what this config key does.
+
+[1]: https://github.com/XanTheDragon/XModConfig/wiki/%3F-(Nullable)

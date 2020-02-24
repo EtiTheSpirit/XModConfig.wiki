@@ -10,7 +10,7 @@ Here, you will see various tutorials on how to implement XModConfig, as well as 
 
 # API Reference
 ### Main Classes
-* [XModConfig](https://github.com/XanTheDragon/XModConfig/wiki/API-Reference:-XModConfig)
+* **[XModConfig](https://github.com/XanTheDragon/XModConfig/wiki/API-Reference:-XModConfig)**
 * [ConfigContainer](https://github.com/XanTheDragon/XModConfig/wiki/API-Reference:-ConfigContainer)
 
 ### Sub-Classes

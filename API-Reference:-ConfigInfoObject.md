@@ -11,7 +11,7 @@ The default value that this config key will be given if it does not already have
 If true, the value type of this config key will be enforced so that it is equal to the value type of `default` (e.g. if `default` is a number, then the value stored in this config key can *only* be number - nothing else). This is mainly enforced in the GUI. The GUI will prevent users from entering text if `default` is a number and `enforceType` is true, for instance. If this is false, the config value will show up as a text box no matter what type the default value is. This must be true to leverage the unique UI elements for specific types.
 
 ### [table?][1] limits
-If specified, this table must have two values at a minimum. Its structure is `[min, max, isWholeOnly]`. `isWholeOnly` should be tested to be `== true` as it is not guaranteed to be a boolean value (it may be nil).
+If specified, this table must have two values at a minimum. Its structure is `[min, max, isWholeOnly]`. `isWholeOnly` should be tested to be `== true` as it is not guaranteed to be a boolean value (it may be nil). This is only used if `default` is a `number` and `enforceType` is `true`. This limits the number value to be >= `min`, <= `max`, and if `isWholeOnly` is true, will enforce that it contains no decimals.
 
 ### table display
 Contains....

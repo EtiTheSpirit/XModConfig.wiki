@@ -1,1 +1,1 @@
-The `[readonly]` attribute is used for documentation purposes. It is incredibly simple: The applicable value can only be read. Attempting to set the value will throw an error.
+If a property has the `[readonly]` attribute applied to it, then the applicable value can only be read from. Attempting to set the value will throw an error.

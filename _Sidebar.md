@@ -1,3 +1,6 @@
+# Home
+* [Click Here to go Home](https://github.com/XanTheDragon/XModConfig/wiki)
+
 # Setting Up
 * [Step 1: Getting Started](https://github.com/XanTheDragon/XModConfig/wiki/1---Getting-Started)
 * [Step 2: Telling XModConfig Your Mod Exists](https://github.com/XanTheDragon/XModConfig/wiki/2---%5BBoth-Modes%5D-Updating-your-mod-to-contain-XModConfig)

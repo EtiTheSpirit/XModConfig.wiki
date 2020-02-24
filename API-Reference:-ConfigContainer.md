@@ -16,7 +16,7 @@ Represents the current manner in which the ConfigContainer is able to store data
 * This will be 2 if XModConfig was not able to create a configuration representation in the current context due to player, world, and entity all being nil (or entity not being the player)
 * This will be 3 if unsafe Lua is enabled and no references are required to make a configuration work.
 
-### bool **IsUnsafeLuaEnabled** [readonly]
+### boolean **IsUnsafeLuaEnabled** [readonly]
 A direct reference to XModConfig.IsUnsafeLuaEnabled. True if Starbound is allowing full Lua access because the user set unsafe Lua to `true` in their game data file.
 
 ### string **ModName** [readonly]

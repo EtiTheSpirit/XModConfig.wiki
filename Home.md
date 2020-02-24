@@ -6,9 +6,16 @@ Here, you will see various tutorials on how to implement XModConfig, as well as 
 **It is strongly recommended that you install from Steam, as Steam builds are guaranteed to be stable.**
 
 You will want to go to the Steam Workshop for Starbound and install all three components of XModConfig.
-* [The Root Systems](https://steamcommunity.com/sharedfiles/filedetails/?id=1998924334)
-* [The API](https://steamcommunity.com/sharedfiles/filedetails/?id=1998920174)
-* [The GUI](https://steamcommunity.com/sharedfiles/filedetails/?id=1998921194)
+1) [The Root Systems](https://steamcommunity.com/sharedfiles/filedetails/?id=1998924334)
+2) [The API](https://steamcommunity.com/sharedfiles/filedetails/?id=1998920174)
+3) [The GUI](https://steamcommunity.com/sharedfiles/filedetails/?id=1998921194)
+
+After this, you're done! From here, it is ***VERY STRONGLY ADVISED*** that you get Quickbar Mini ([Click Here](https://steamcommunity.com/sharedfiles/filedetails/?id=1088459034)) as this allows you to access the config GUI without the need of an item.
+
+If you cannot install Quickbar Mini for any reason, follow these steps:
+1) Enable administrator mode by entering `/admin` into the chat.
+2) Move your mouse cursor so that it is on top of your player.
+3) Enter `/spawnitem xmodconfigurator` into the chat and press enter. It will spawn the item at your cursor. Use this item to open the config GUI.
 
 # Tutorial: Setting Up The API (For Developers)
 * [Step 1: Getting Started](https://github.com/XanTheDragon/XModConfig/wiki/1---Getting-Started)

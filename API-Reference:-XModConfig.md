@@ -13,7 +13,7 @@ Attempts to instantiate a new [ConfigContainer][1] from the given mod name. This
 
 # Properties
 
-### bool IsUnsafeLuaEnabled [readonly]
+### bool IsUnsafeLuaEnabled [`[readonly]`][4]
 True if Starbound is allowing full Lua access because the user set safeScripts=false to true in their game data file. If this is true, the config will save to a local file present in...
 * `%appdata%\.StarboundModConfigs\modName\config.cfg` on Windows
 * `~/.StarboundModConfigs/modName/config.cfg` on OS-X and Linux.
@@ -30,3 +30,4 @@ Returns `nil` if `IsUnsafeLuaEnabled` is false. Returns `true` if the current OS
 [1]: https://github.com/XanTheDragon/XModConfig/wiki/API-Reference:-ConfigContainer
 [2]: https://github.com/XanTheDragon/XModConfig/wiki/API-Reference:-Variant
 [3]: https://github.com/XanTheDragon/XModConfig/wiki/API-Reference:-ModListTable
+[4]: https://github.com/XanTheDragon/XModConfig/wiki/API-Reference:-readonly-Attribute

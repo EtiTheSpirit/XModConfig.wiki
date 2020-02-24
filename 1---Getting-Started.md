@@ -1,3 +1,5 @@
+There are two possible ways your mod can employ the use of XModConfig.
+
 ## Route #1: Optional Mode
 ### Your mod *optionally* uses XModConfig, and *will* work without it installed.
 **Only follow this step if you are taking Route #1.**

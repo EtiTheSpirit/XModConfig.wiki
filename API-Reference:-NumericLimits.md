@@ -1,4 +1,4 @@
-# THIS CHANGE IS NOT LIVE. Do not attempt to use this object!
+# THIS CHANGE IS NOT LIVE.
 Used in the `limits` key of a [ConfigInfoObject][1], this stores the limits for a numeric value. It is a `table` with unique formatting.
 
 ***

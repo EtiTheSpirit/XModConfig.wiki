@@ -8,6 +8,12 @@ ConfigInfoContainer is a Lua-representation of `XMODCONFIG.config.patch`, with p
 A user-friendly display name for your mod. For instance, my personal mod would have this data set to `Spirit Guardian Mod Redux`.
 
 ### Dictionary<string, [ConfigInfoObject][1]> ConfigInfo
-A lookup of every config key to its corresponding [ConfigInfoObject][1].
+A lookup of every config key to its corresponding [ConfigInfoObject][1]. The key of a specific object in `ConfigInfo` will be identical to its corresponding [ConfigInfoObject][1]'s `key` property. For instance:
+```lua
+local targetKey = "myConfigKey"
+local myConfigObject = ConfigInfo[targetKey]
+print(myConfigObject.key == targetKey)
+```
+`> true`
 
 [1]: https://github.com/XanTheDragon/XModConfig/wiki/API-Reference:-ConfigInfoObject

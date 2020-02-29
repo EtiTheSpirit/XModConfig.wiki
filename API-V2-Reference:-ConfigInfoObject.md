@@ -13,7 +13,7 @@ The default value that this config key will be given if it does not already have
 If true, and if the value type is enforced to `number`, dropping focus on the textbox if it is empty (e.g. erasing it all, pressing enter) will cause it to be reset its display `Default` and will write `Default` to the config key.
 
 ### [string?][1] Type
-See [KeyType][4] for the available types. A type overrides certain behaviors in the GUI and add extra functionality, for instance, keybind behavior for text boxes.
+See [KeyType][4] for the available types. A type overrides certain behaviors in the GUI and adds extra functionality, for instance, keybind behavior for text boxes.
 
 ### [DataLimits?][3] Limits
 If specified, this table must have two values at a minimum. Its structure is `[min, max, isWholeOnly]`. `isWholeOnly` should be tested to be `== true` as it is not guaranteed to be a boolean value (it may be nil). This is only used if `default` is a `number` and `enforceType` is `true`. This limits the number value to be >= `min`, <= `max`, and if `isWholeOnly` is true, will enforce that it contains no decimals.

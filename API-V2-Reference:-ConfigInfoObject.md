@@ -15,20 +15,22 @@ If true, the value type of this config key will be enforced so that it is equal 
 If true, and if the value type is enforced to `number`, dropping focus on the textbox if it is empty (e.g. erasing it all, pressing enter) will cause it to be reset its display `Default` and will write `Default` to the config key.
 
 ### [string?][1] Type
-If defined, `Type` can be three types: `keybind`, `array`, or `dictionary`. A type overrides certain behaviors. If this is defined, `EnforcePrimitiveType` should remain undefined (do not enter it into your JSON key), and in Lua, it will always be `nil`.
+If defined, `Type` can be two types. See [KeyType][4] for the available types. A type overrides certain behaviors. 
+###### If this is defined, `EnforcePrimitiveType` should remain undefined (do not enter it into your JSON key), and in Lua, it will always be `nil`.
 
-### [NumericLimits][3] Limits
+### [DataLimits][3] Limits
 If specified, this table must have two values at a minimum. Its structure is `[min, max, isWholeOnly]`. `isWholeOnly` should be tested to be `== true` as it is not guaranteed to be a boolean value (it may be nil). This is only used if `default` is a `number` and `enforceType` is `true`. This limits the number value to be >= `min`, <= `max`, and if `isWholeOnly` is true, will enforce that it contains no decimals.
 
 ### table Display
 Contains....
 
-#### string Name
+#### string Display.Name
 The user-friendly name of this config key.
 
-#### [string?][1] Description
+#### [string?][1] Display.Description
 A more detailed description of what this config key does.
 
 [1]: https://github.com/XanTheDragon/XModConfig/wiki/%3F-(Nullable)
 [2]: https://github.com/XanTheDragon/XModConfig/wiki/API-Reference:-Variant
 [3]: https://github.com/XanTheDragon/XModConfig/wiki/API-V2-Reference:-DataLimits
+[4]: https://github.com/XanTheDragon/XModConfig/wiki/API-V2-Reference:-KeyType

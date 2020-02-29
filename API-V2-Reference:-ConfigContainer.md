@@ -42,6 +42,8 @@ Attempts to get the value associated with the given config key, or returns `defa
 ### void Remove(string *key*)
 Identical to calling Set(*key*, nil). Serves as a mnemonic reference. This will error if `key` is not a `string`
 
+### [Variant][2] **GetDefault**(string *key*)
+Attempts to get the default value associated with this key. If this key does not explicitly have a default value defined in the registry, this method will return `nil`.
 
 [1]: https://starbounder.org/Modding:Lua/Tables/Player
 [2]: https://github.com/XanTheDragon/XModConfig/wiki/API-Reference:-Variant

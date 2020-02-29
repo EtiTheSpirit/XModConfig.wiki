@@ -28,6 +28,8 @@ A reference to this mod's ID. This is identical to the string parameter that **X
 ### table **RawJSON** *[`[readonly]`][3]*
 A reference to the raw JSON data stored if unsafe Lua is enabled.
 
+### [ConfigInfoContainer][4] **RegistryJSON** *[`[readonly]`][3]*
+A reference to the raw config data for this mod, exposing information such as default values, and various UI element components (e.g. display name and description).
 
 # Methods
 
@@ -44,3 +46,4 @@ Identical to calling Set(*key*, nil). Serves as a mnemonic reference. This will 
 [1]: https://starbounder.org/Modding:Lua/Tables/Player
 [2]: https://github.com/XanTheDragon/XModConfig/wiki/API-Reference:-Variant
 [3]: https://github.com/XanTheDragon/XModConfig/wiki/API-Reference:-readonly-Attribute
+[4]: https://github.com/XanTheDragon/XModConfig/wiki/API-V2-Reference:-ConfigInfoContainer

@@ -13,7 +13,7 @@ A lookup of every config key to its corresponding [ConfigInfoObject][1]. The key
 local targetKey = "myConfigKey"
 local myConfigObject = ConfigInfo[targetKey]
 print(myConfigObject.key == targetKey)
+-- > true
 ```
-`> true`
 
 [1]: https://github.com/XanTheDragon/XModConfig/wiki/API-V2-Reference:-ConfigInfoObject

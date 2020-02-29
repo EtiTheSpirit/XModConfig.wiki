@@ -1,5 +1,5 @@
 # API V2 IS NOT LIVE! Do not attempt to use API V2!
-A KeyType is a string value that corresponds to special behavior in the config GUI. There are three possible values.
+A KeyType is a string value that corresponds to special behavior in the config GUI.
 
 ### KeyType - `keybind`
 The `keybind` type causes the GUI to create a button that, when clicked, listens to the next key press. It will remember the key that is pressed. This behaves identically to Starbound's stock Controls menu. This allows multiple keys to be assigned.

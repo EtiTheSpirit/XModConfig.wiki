@@ -8,8 +8,5 @@
 * [Step 3b: Implementation (Optional Mode)](https://github.com/XanTheDragon/XModConfig/wiki/3-%5BOptional-Mode%5D-Usage-Example)
 
 ## API References
-### Version 1
-https://github.com/XanTheDragon/XModConfig/wiki/API-V1-Reference-Hub
-
-### Version 2 (WIP)
-https://github.com/XanTheDragon/XModConfig/wiki/API-V2-Reference-Hub
+* [Version 1](https://github.com/XanTheDragon/XModConfig/wiki/API-V1-Reference-Hub)
+* [Version 2 (WIP)](https://github.com/XanTheDragon/XModConfig/wiki/API-V2-Reference-Hub)

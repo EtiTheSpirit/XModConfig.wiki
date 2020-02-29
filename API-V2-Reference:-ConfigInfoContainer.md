@@ -1,4 +1,6 @@
 # THIS CHANGE IS NOT LIVE. Do not attempt to use API V2!
+#### If you need to get back to V1 ConfigInfoContainer, [CLICK HERE](https://github.com/XanTheDragon/XModConfig/wiki/API-Reference:-ConfigInfoContainer)
+
 ConfigInfoContainer is a Lua-representation of `XMODCONFIG.config.patch`, with potential minor modifications.
 
 # Indices in Lua

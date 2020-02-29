@@ -6,9 +6,3 @@ The `keybind` type causes the GUI to create a button that, when clicked, listens
 
 ### KeyType - `keybindone`
 Identical to `keybind`, but it cannot have multiple keys assigned to the same action.
-
-### KeyType - `array`
-This key type is a list of objects. The array's limits can be defined via defining information in the `Limits` field of the [ConfigInfoObject][1]. See [DataLimits][2] for more information.
-
-[1]: https://github.com/XanTheDragon/XModConfig/wiki/API-V2-Reference:-ConfigInfoObject
-[2]: https://github.com/XanTheDragon/XModConfig/wiki/API-V2-Reference:-DataLimits

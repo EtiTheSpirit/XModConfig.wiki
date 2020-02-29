@@ -5,7 +5,7 @@ ModListTable is a stock Lua `table` and is not a unique class representation, bu
 
 # Indices
 
-### string[] ModsWithConfig
+### string[] RegisteredMods
 This array is a list of strings storing every registered mod name (registered via `XMODCONFIG.config.patch`)
 
 ### Dictionary<string, [ConfigInfoContainer][1]> ModList

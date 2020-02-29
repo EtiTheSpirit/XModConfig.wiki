@@ -1,7 +1,7 @@
 # API V2 IS NOT LIVE! Do not attempt to use API V2!
 #### If you need to get back to V1 ConfigContainer, [CLICK HERE](https://github.com/XanTheDragon/XModConfig/wiki/API-Reference:-ConfigContainer)
 
-ConfigContainer is the object created by XModConfig's constructor. This object allows editing of configuration data for a specific mod.
+Configuration is the object created by XModConfig's constructor. This object allows editing of configuration data for a specific mod. It used to be called `ConfigContainer` in V1.
 
 # Properties
 

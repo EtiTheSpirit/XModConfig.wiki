@@ -10,7 +10,7 @@ The key this configuration value has associated with it.
 The default value that this config key will be given if it does not already have a value.
 
 ### [boolean?][1] ResetIfEmpty
-If true, and if the value type is enforced to `number`, dropping focus on the textbox if it is empty (e.g. erasing it all, pressing enter) will cause it to be reset its display `Default` and will write `Default` to the config key.
+If true, and if the default value is `number` or `string`, dropping focus on the textbox if it is empty (e.g. erasing it all, pressing enter) will cause it to be reset to the value of `Default` and write that to the config key rather than a nil / empty value.
 
 ### [string?][1] Type
 See [KeyType][4] for the available types. A type overrides certain behaviors in the GUI and adds extra functionality, for instance, keybind behavior for text boxes.

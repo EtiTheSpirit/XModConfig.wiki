@@ -9,15 +9,11 @@ The key this configuration value has associated with it.
 ### [Variant][2] Default
 The default value that this config key will be given if it does not already have a value.
 
-### [boolean?][1] EnforcePrimitiveType
-If true, the value type of this config key will be enforced so that it is equal to the value type of `Default` (e.g. if `Default` is a number, then the value stored in this config key can *only* be number - nothing else). This is mainly enforced in the GUI. The GUI will prevent users from entering text if `Default` is a number and `EnforcePrimitiveType` is true, for instance. If this is false, the config value will show up as a text box no matter what type the default value is. This must be true to leverage the unique UI elements for specific types. **This does NOT apply if `Default` is an array or table.** If `Default` is an array or table, the GUI will behave as if `EnforcePrimitiveType` is true no matter what.
-
 ### [boolean?][1] ResetIfEmpty
 If true, and if the value type is enforced to `number`, dropping focus on the textbox if it is empty (e.g. erasing it all, pressing enter) will cause it to be reset its display `Default` and will write `Default` to the config key.
 
 ### [string?][1] Type
-If defined, `Type` can be two types. See [KeyType][4] for the available types. A type overrides certain behaviors. 
-###### If this is defined, `EnforcePrimitiveType` should remain undefined (do not enter it into your JSON key), and in Lua, it will always be `nil`.
+See [KeyType][4] for the available types. A type overrides certain behaviors in the GUI and add extra functionality, for instance, keybind behavior for text boxes.
 
 ### [DataLimits?][3] Limits
 If specified, this table must have two values at a minimum. Its structure is `[min, max, isWholeOnly]`. `isWholeOnly` should be tested to be `== true` as it is not guaranteed to be a boolean value (it may be nil). This is only used if `default` is a `number` and `enforceType` is `true`. This limits the number value to be >= `min`, <= `max`, and if `isWholeOnly` is true, will enforce that it contains no decimals.

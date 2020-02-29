@@ -4,7 +4,7 @@ XModConfig is the core static class that marshals access to mod configuration en
 
 # Constructors
 
-### [ConfigContainer][1] XModConfig:Instantiate(*string* modName)
+### [Configuration][1] XModConfig:Instantiate(*string* modName)
 Attempts to instantiate a new [ConfigContainer][1] from the given mod name. This has several cases in which it will error (and return nil), including:
 * If the `modName` parameter isn't a string
 * If the `modName` parameter is empty or is only whitespace
@@ -29,7 +29,7 @@ Returns the list of registered mods. See [ModListTable][3] for more information.
 ### [boolean?][5] IsWindows()
 Returns `nil` if `IsUnsafeLuaEnabled` is false. Returns `true` if the current OS is Windows (tested by looking for `windir` in the system environment variables) and `false` if it is not. This is mainly used by the GUI to display the config file path, but is exposed since it could be handy.
 
-[1]: https://github.com/XanTheDragon/XModConfig/wiki/API-V2-Reference:-ConfigContainer
+[1]: https://github.com/XanTheDragon/XModConfig/wiki/API-V2-Reference:-Configuration
 [2]: https://github.com/XanTheDragon/XModConfig/wiki/API-Reference:-Variant
 [3]: https://github.com/XanTheDragon/XModConfig/wiki/API-V2-Reference:-ModListTable
 [4]: https://github.com/XanTheDragon/XModConfig/wiki/API-Reference:-readonly-Attribute

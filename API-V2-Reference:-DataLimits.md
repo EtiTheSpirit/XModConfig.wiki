@@ -19,15 +19,15 @@ If true, the value entered into the GUI must be a whole number and will not allo
 ***
 
 ## .. If this is limiting an array or dictionary value
-### [number?][1] Length
+### [number?][2] Length
 If defined, this is the predetermined number of entries that exist in the table. Its length cannot be changed. **This will cause an error to occur on instantiation if its value is <= 0.**
 
 ###### n.b. if `Length` is defined, *`MaxLength` is ignored.*
 
-### [number?][1] MaxLength
+### [number?][2] MaxLength
 If defined, this is the maximum possible number of entries that exist in the table. Users will be allowed to add entries until the number of entries in the table meets this value. **This will cause an error to occur on instantiation if its value is <= 0.**
 
-### [string?][1] EnforcedType
+### [string?][2] EnforcedType
 If defined, this enforces that the values of the table are only of the given type. For the available types, see [ArrayDataType][3]. **This will cause an error to occur on instantiation if its value is not a valid ArrayDataType.**
 
 **Example:**

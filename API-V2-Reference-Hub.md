@@ -1,6 +1,6 @@
 ### Main Classes
 * **[XModConfig](https://github.com/XanTheDragon/XModConfig/wiki/API-V2-Reference:-XModConfig)**
-* [ConfigContainer](https://github.com/XanTheDragon/XModConfig/wiki/API-V2-Reference:-ConfigContainer)
+* [Configuration](https://github.com/XanTheDragon/XModConfig/wiki/API-V2-Reference:-Configuration)
 
 ### Sub-Classes
 * [ModListTable](https://github.com/XanTheDragon/XModConfig/wiki/API-V2-Reference:-ModListTable)

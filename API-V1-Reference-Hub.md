@@ -1,4 +1,3 @@
-# API V1 Reference
 ### Main Classes
 * **[XModConfig](https://github.com/XanTheDragon/XModConfig/wiki/API-Reference:-XModConfig)**
 * [ConfigContainer](https://github.com/XanTheDragon/XModConfig/wiki/API-Reference:-ConfigContainer)

@@ -16,4 +16,4 @@ print(myConfigObject.key == targetKey)
 ```
 `> true`
 
-[1]: https://github.com/XanTheDragon/XModConfig/wiki/API-Reference:-ConfigInfoObject
+[1]: https://github.com/XanTheDragon/XModConfig/wiki/API-V2-Reference:-ConfigInfoObject

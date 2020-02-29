@@ -25,8 +25,5 @@ If you cannot install Quickbar Mini for any reason, follow these steps:
 * [Step 3b: Implementation (Optional Mode)](https://github.com/XanTheDragon/XModConfig/wiki/3-%5BOptional-Mode%5D-Usage-Example)
 
 # API References
-## Version 1
-https://github.com/XanTheDragon/XModConfig/wiki/API-V1-Reference-Hub
-
-## Version 2 (In Development -- See [Projects: API V2](https://github.com/XanTheDragon/XModConfig/projects/1))
-https://github.com/XanTheDragon/XModConfig/wiki/API-V2-Reference-Hub
+* [Version 1](https://github.com/XanTheDragon/XModConfig/wiki/API-V1-Reference-Hub)
+* [Version 2 (In Development)](https://github.com/XanTheDragon/XModConfig/wiki/API-V2-Reference-Hub)

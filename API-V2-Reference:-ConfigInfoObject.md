@@ -19,7 +19,7 @@ If true, and if the value type is enforced to `number`, dropping focus on the te
 If defined, `Type` can be two types. See [KeyType][4] for the available types. A type overrides certain behaviors. 
 ###### If this is defined, `EnforcePrimitiveType` should remain undefined (do not enter it into your JSON key), and in Lua, it will always be `nil`.
 
-### [DataLimits][3] Limits
+### [DataLimits?][3] Limits
 If specified, this table must have two values at a minimum. Its structure is `[min, max, isWholeOnly]`. `isWholeOnly` should be tested to be `== true` as it is not guaranteed to be a boolean value (it may be nil). This is only used if `default` is a `number` and `enforceType` is `true`. This limits the number value to be >= `min`, <= `max`, and if `isWholeOnly` is true, will enforce that it contains no decimals.
 
 ### table Display

@@ -3,9 +3,7 @@
 
 ConfigInfoContainer is a Lua-representation of `XMODCONFIG.config.patch`, with potential minor modifications.
 
-# Indices in Lua
-###### n.b. "in Lua" means when acquired via [XModConfig::GetConfigurableMods](https://github.com/XanTheDragon/XModConfig/wiki/API-Reference:-ModListTable). The JSON formatting in XMODCONFIG.config.patch may be different, but it will not affect the data specified here.
-
+# Indices
 ### string FriendlyName
 A user-friendly display name for your mod. For instance, my personal mod would have this data set to `Spirit Guardian Mod Redux`.
 

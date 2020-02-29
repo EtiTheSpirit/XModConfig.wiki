@@ -28,7 +28,7 @@ If defined, this is the predetermined number of entries that exist in the table.
 If defined, this is the maximum possible number of entries that exist in the table. Users will be allowed to add entries until the number of entries in the table meets this value. **This will cause an error to occur on instantiation if its value is <= 0.**
 
 ### [string?][2] EnforcedType
-If defined, this enforces that the values of the table are only of the given type. For the available types, see [ArrayDataType][3]. **This will cause an error to occur on instantiation if its value is not a valid ArrayDataType.**
+If defined, this enforces that the values of the table are only of the given type. For the available types, see [ArrayDataType][3]. **This will cause an error to occur on instantiation if its value is not a valid ArrayDataType.** If this is not specified, it assumes `string`.
 
 **Example:**
 ```

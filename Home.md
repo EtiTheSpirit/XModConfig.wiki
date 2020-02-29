@@ -24,17 +24,9 @@ If you cannot install Quickbar Mini for any reason, follow these steps:
 * [Step 3a: Implementation (Required Mode)](https://github.com/XanTheDragon/XModConfig/wiki/3-%5BRequired-Mode%5D-Usage-Example)
 * [Step 3b: Implementation (Optional Mode)](https://github.com/XanTheDragon/XModConfig/wiki/3-%5BOptional-Mode%5D-Usage-Example)
 
-# API Reference
-### Main Classes
-* **[XModConfig](https://github.com/XanTheDragon/XModConfig/wiki/API-Reference:-XModConfig)**
-* [ConfigContainer](https://github.com/XanTheDragon/XModConfig/wiki/API-Reference:-ConfigContainer)
+# API References
+## Version 1
+https://github.com/XanTheDragon/XModConfig/wiki/API-V1-Reference-Hub
 
-### Sub-Classes
-* [ModListTable](https://github.com/XanTheDragon/XModConfig/wiki/API-Reference:-ModListTable)
-* [ConfigInfoContainer](https://github.com/XanTheDragon/XModConfig/wiki/API-Reference:-ConfigInfoContainer)
-* [ConfigInfoObject](https://github.com/XanTheDragon/XModConfig/wiki/API-Reference:-ConfigInfoObject)
-
-### Other
-* [`readonly` Attribute](https://github.com/XanTheDragon/XModConfig/wiki/API-Reference:-readonly-Attribute)
-* [Variant](https://github.com/XanTheDragon/XModConfig/wiki/API-Reference:-Variant)
-* [? (Nullable)](https://github.com/XanTheDragon/XModConfig/wiki/%3F-(Nullable))
+## Version 2 (In Development -- See [Projects: API V2](https://github.com/XanTheDragon/XModConfig/projects/1)
+https://github.com/XanTheDragon/XModConfig/wiki/API-V2-Reference-Hub

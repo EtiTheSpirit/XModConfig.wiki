@@ -1,4 +1,5 @@
 # THIS CHANGE IS NOT LIVE. Do not attempt to use API V2!
+#### If you need to get back to V1 ConfigInfoObject, [CLICK HERE](https://github.com/XanTheDragon/XModConfig/wiki/API-Reference:-ConfigInfoObject)
 ConfigInfoObject is a packet of data used to represent a specific configuration key and its associated data. A mod can specify as many of these as necessary. This stores information necessary for XModConfig to handle a given piece of config data.
 
 # Properties

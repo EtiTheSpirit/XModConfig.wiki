@@ -4,7 +4,7 @@ XModConfig is the core static class that marshals access to mod configuration en
 
 # Constructors
 
-### [Configuration][1] XModConfig:Instantiate(*string* modName)
+### [Configuration][1] XModConfig:Instantiate(string *modName*)
 Attempts to instantiate a new [Configuration][1] from the given mod name. This has several cases in which it will error (and return nil), including:
 * If the `modName` parameter isn't a string
 * If the `modName` parameter is empty or is only whitespace
@@ -25,6 +25,10 @@ True if Starbound is allowing full Lua access because the user set safeScripts=f
 
 ### [ModListTable][3] GetConfigurableMods()
 Returns the list of registered mods. See [ModListTable][3] for more information. **Notice:** If XModConfig is not installed properly, this will return nil.
+
+### boolean IsModRegistered(string *modName*)
+Tests whether or not the specified mod name has been registered in XModConfig properly (via patching `XMODCONFIG.config`). If the given `modName` parameter violates the rules as defined by the constructor (see `Instantiate` at the top), this method will return false regardless of whether or not that name has been defined in config, as it is an illegal name. This can be used to conditionally call `Instantiate` for certain cases where a mod may not exist, which is primarily in cases where a mod is used to expose config keys for another mod (secret configs, if you will)
+
 
 ### [boolean?][5] IsWindows()
 Returns `nil` if `IsUnsafeLuaEnabled` is false. Returns `true` if the current OS is Windows (tested by looking for `windir` in the system environment variables) and `false` if it is not. This is mainly used by the GUI to display the config file path, but is exposed since it could be handy.

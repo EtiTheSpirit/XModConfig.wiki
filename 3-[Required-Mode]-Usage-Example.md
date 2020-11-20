@@ -8,7 +8,9 @@ require("scripts/api/XModConfig.lua")
 -- Specify an empty local for my mod's config object.
 local MyModConfig
 
--- This function needs to be run after init() is done. That's all that matters.
+-- This function needs to be run after init() is done and before the first update() call. That's all that matters.
+-- This can be done by storing a local boolean value named something like "hasDonePostInit", and if it's false, call this function at the top
+-- of update().
 function postinit()
 	-- Create the mod container.
 	MyModConfig = XModConfig:Instantiate("My mod ID here")

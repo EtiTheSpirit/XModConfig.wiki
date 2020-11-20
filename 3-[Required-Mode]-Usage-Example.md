@@ -1,6 +1,6 @@
 # STOP! If your mod doesn't require users to have XModConfig (you picked *Route #1* in Getting Started), these are the wrong instructions!
 
-Implementation of XModConfig is incredibly straightforward. Let's look at an example:
+Implementation of XModConfig is incredibly straightforward. Let's look at a pseudo-code example. This script should be registered as a player script, which can be done by creating a player.config.patch file and referencing this lua file.
 
 ```lua
 require("scripts/api/XModConfig.lua")
@@ -8,8 +8,9 @@ require("scripts/api/XModConfig.lua")
 -- Specify an empty local for my mod's config object.
 local MyModConfig
 
--- This function runs after init() is done. That's all that matters.
+-- This function needs to be run after init() is done. That's all that matters.
 function postinit()
+	-- Create the mod container.
 	MyModConfig = XModConfig:Instantiate("My mod ID here")
 	
 	-- try to get myConfigKeyHere, or true if it doesn't exist.
